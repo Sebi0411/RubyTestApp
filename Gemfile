@@ -17,7 +17,7 @@ gem "stimulus-rails"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
 
-gem 'friendly_id', "~> 5.6"
+gem 'friendly_id', "~> 5.7"
 gem 'devise', '~> 5.0', '>= 5.0.3'
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
